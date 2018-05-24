@@ -4,6 +4,8 @@
 
 **Interns :** Nishit Patel and Sachin Mahadev Jadhav
 
+**Abstract :**
+
 The prime motive of this project is to make sensor node based on Atmega32 platform that has the following features:
 
 * A custom built power supply for optimized for low power sensor node applications
