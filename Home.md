@@ -1,4 +1,4 @@
-## Welcome to the **Low-Cost-Sensor-Node** wiki!
+## Welcome to the **Low_Cost_Sensor_Node** wiki!
 
 **Mentors :** Parin Chheda, Kalind Karia
 
