@@ -1,13 +1,15 @@
-#### Day 1 (22nd May)
-# What is a Unique Selling Proposition (USP)?
-## The unique selling proposition, or unique selling point (USP), is a marketing concept that refers to any factor or aspect of an object or service that differentiates it from competition and highlights its unique benefits to consumers. A USP answers the question “how is your product better than that of your competitors?”
-# studied different WSN available in comparison with their cost ,range,power. 
- ## 1.Xbee pro price 3250 power 60mW to 100mW.
- ## 2. Disrubited mesh network module DRF1110N20-N 
-   > specfications:
-   > 433 MHz Transreceiver  
-   >  supply 2.1 V - 3.6 v
-   > range distance - 400 to 500 meters
+### Day 1 (22nd May 2018)
+---
+* #### What is a Unique Selling Proposition (USP)?
+  The **unique selling proposition**, or **unique selling point (USP)**, is a marketing concept that refers to any factor or aspect of an object or service that differentiates it from competition and highlights its unique benefits to consumers. A USP answers the question “how is your product better than that of your competitors?”
+* #### Researched about different WSN available in comparison with their cost, range, power
+  - **Xbee pro:**  
+    **Cost:** Rs. 3250  
+    **Power:** 60mW to 100mW
+  - **Disrubited mesh network module DRF1110N20-N** ([refer](link))  
+    **Freq. of operation:** 433 MHz Transceiver  
+    **Supply:** 2.1 V - 3.6 V  
+    **Range:** 400 to 500 meters
 ## 3.Wireless transrecevier  CC2420 Namimote with Customization.
 # overview of WSN `https://edisciplinas.usp.br/pluginfile.php/1140742/mod_resource/content/1/Wireless%20Sensor%20Networks.pdf`
 # Study of datsheet of NRF2401 `https://www.sparkfun.com/datasheets/RF/nRF2401rev1_1.pdf`
