@@ -30,8 +30,9 @@
 ---
 ## Day 2 (23rd May 2018)
 
-* 
-* 
+* #### Study of RF24 library and useful API.  ([refer](http://tmrh20.github.io/RF24/))
+* #### power levels in nRF24l01
+   - -18 dBm ,-12dBm,-6dBm,0dBm
 
 ---
 ## Day 3 (24th May 2018)
