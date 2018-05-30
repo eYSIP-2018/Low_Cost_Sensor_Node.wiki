@@ -49,6 +49,7 @@
 * #### testing with battery and AMS117 (3.3v) bypassing the LDO on pro-mini green power led on 
    - sleep mode current 
      * NRF connected on PCB 2.03 mA in sleep mode 
+     * NRF removed from PCB
      1. 1.28 mA (1168uA) without making all pin o/p
      2. 0.60 mA (474uA) making all pin as o/p pins 
 * #### verification of LPM sleep mode result using Lowpower.h library 
