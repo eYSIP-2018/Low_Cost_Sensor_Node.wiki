@@ -12,20 +12,30 @@
 ---
 ## Day 2 (23rd May 2018)
 
-* 
-* 
+* #### Study of LDO datasheets
+  - AMS117 ([refer](http://pdf1.alldatasheet.com/datasheet-pdf/view/49118/ADMOS/AMS1117.html))
+    - cost:- Rs. 12
+  - LM1117 ([refer](http://www.ti.com/lit/ds/symlink/lm1117.pdf))
+    - cost:- Rs. 5
+  - AP2112 ([refer](http://pdf1.alldatasheet.com/datasheet-pdf/view/453659/BCDSEMI/AP2112.html))
+    - cost:- Rs. 5.75  
 
 ---
 ## Day 3 (24th May 2018)
 
-* 
-* 
+* #### Hardware interface with arduino pro mini & nRF2401
+* #### Measure current of arduino pro mini supply through FTDI chip
+ - Sleep mode :- 3.23mA
+ - Normal mode :- 11.5mA
 
 ---
 ## Day 4 (25th May 2018)
 
-* 
-* 
+* #### Design circuit in eagle schematic and done routing (Arduino pro mini & nRF24l01)
+* #### Made hardware of that design and test it
+* #### Measure sleep mode current of arduino on hardware (Supply through a battery)
+ - when nRF24l01 is connected :- 2.01mA
+ - When nRF24l01 is not connected :- 0.6mA
 
 ---
 ## Day 5 (26th May 2018)
