@@ -32,24 +32,39 @@
 
 * #### Study of RF24 library and useful API.  ([refer](http://tmrh20.github.io/RF24/))
 * #### power levels in nRF24l01
-   - -18 dBm ,-12dBm,-6dBm,0dBm
-
+   - -18 dBm (MIN) ,-12dBm(LOW),-6dBm (HIGH),0dBm(MAX)
+* #### Set and get power levels in nRF24l01 
+   - using SetPaLelevl(); and GetPalevel();  functions
 ---
 ## Day 3 (24th May 2018)
 
-* 
-* 
-
+* #### Study Of Low power modes in Atmega328p from Datasheet 
+* #### Writing  embedded code for LPM in Power down (*sleep*) mode .
+* #### Some new useful API's from RF24 library .
 ---
 ## Day 4 (25th May 2018)
-
-* 
-* 
-
+*  #### Testing of Power down mode of atmega328p pro mini powering from USB cable through FTDI chip .
+*  **Readings on pro mini 3.3V**
+   - sleep mode current (3.2mA) all pins set as o/p pins (power led on and LDO in the path of VCC)
+* #### testing with battery and AMS117 (3.3v) bypassing the LDO on pro-mini green power led on 
+   - sleep mode current 
+     * NRF connected on PCB 2.03 mA in sleep mode 
+     1. 1.28 mA (1168uA) without making all pin o/p
+     2. 0.60 mA (474uA) making all pin as o/p pins 
+* #### verification of LPM sleep mode result using Lowpower.h library 
+   - matched all the result  with embedded code .
+* #### Range test of nRF24l01 in outdoor environment on terres green house farm on different power levels of transmitter.
 ---
 ## Day 5 (26th May 2018)
 
-* 
-* 
+* #### Range test of nRF24l01 in outdoor environment on terres  in green house farm on different power levels of transmitter.
+   - reading packet loss after 6 meter in *MIN* Level
+   - packet loss after 8 meter in *LOW* level
+* ####  Study about packet asssembly in NRF24L01
+* ####  Power Consideration In WSN .
+* ####  Studied diffrent modes of NRF24L01+ ([refer](https://www.sparkfun.com/datasheets/Components/SMD/nRF24L01Pluss_Preliminary_Product_Specification_v1_0.pdf))
+* #### Studied about channel width and bandwidth of available wireles modules and NRF24L01 .
+   - 0 - 124  *(2.4000GHz - 2.5240GHz)* channels available in NRF24L01 .
+* ####  *RSSI* study and  Inverse square low of power and distance. *FRISS Equation* Brief study.
 
 ---
