@@ -67,6 +67,12 @@
   - #### With capacitor (1uF)
     - #### Standby mode :- 1.72 mA
     - #### Sleep mode :- 1.67 mA
+
+---
+## Day 8 (30th May)
+
+* #### Measure current of nRF24L01
   - #### With capacitor (0.1uF)
     - #### Standby mode :- 1.67 mA 
     - #### sleep mode :- 1.62 mA
+* #### component listing
