@@ -69,3 +69,32 @@
 * ####  *RSSI* study and  Inverse square low of power and distance. *FRISS Equation* Brief study.
 
 ---
+## Day 6 (28th May 2018)
+
+* #### Range test of nRF24l01 in outdoor environment on terres  in green house farm on different power levels of transmitter.
+* ####  Study about Bootloader.
+* #### how to burn ARDUINO as ISP bootloader on atmega chip.([refer](http://www.instructables.com/id/How-to-Burn-the-Arduino-BootLoader-on-to-a-AtMega3/))
+* #### Burning bootloader on 32TQFP 3.3v chip using arduino pro mini  and related problems ([refer](https://forum.arduino.cc/index.php?topic=80126.0))
+---
+## Day 7 (29th May 2018)
+* #### Range test of nRF24l01 in green house.
+  - *MIN* power 6 meter
+  - *LOW* power 8 meter 
+  - *MAX* power 16 meter
+* #### how to install  BOOTLOADER tutorials. ([refer](https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader))
+* #### Diffrent available NRF24L01+ modules such as NRF24L01+PA+LNA.
+* #### Diffrence between NRF24L01 , NRF24L01+,NRF24L01+PA+LNA with refrence to performance parameter such as
+    - cost, power levels, range ,LNA availability, Receive Power Detector (RPD) parameter.
+* #### Study and verification testing of diffrent modes with refrence to current consumption in NRF24l01+.
+  - transmitter on *LOW* power (observed results)
+  - active TX -> 1.2 mA
+  - standby I -> 0.04 mA (26 uA in Datasheet)
+  - power down -> 0.00 mA (DMM is not having capability to read upto nA) Theoratical values ( 900nA)
+---
+## Day 8 (30th May 2018)
+* #### Importing Rf24 C++ library library into ATMEL studio 7.0
+* #### Problems faced while importing arduino sketch  directly to atmel studio 7.  
+* #### Installed  Bootloader on Pro mini using Arduino nano as ISP .
+* #### studied basics of avrdude commads.
+* #### Burning of hex file in pro mini using avrdude.
+---
