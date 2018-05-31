@@ -27,7 +27,7 @@
 * #### Measure current of arduino pro mini supply through FTDI chip
   - Sleep mode :- 3.23mA
   - Normal mode :- 11.5mA
-
+* #### Arduino pro mini schematic file ([Refer](https://www.arduino.cc/en/uploads/Main/Arduino-Pro-Mini-schematic.pdf))
 ---
 ## Day 4 (25th May 2018)
 
@@ -46,3 +46,27 @@
 * #### Rang test in outdoor environment (terrace farm)
 
 ---
+## Day 6 (28th MAay 2018)
+
+* #### Comparision of components (LDO,boost converter)
+* #### Rang test in outdoor environment 
+* #### Watch tutorial of LTspice
+
+---
+## Day 7 (29th May 2018)
+
+* #### Design circuit in eagle schamatic of main board
+* #### Rang test in outdoor environment (Datarate :- 1Mbps)
+  - For MIN power :- 0 to 6 m
+  - For LOW power :- 0 to 8 m 
+  - For MAX power :- 0 to 16 m
+* #### Measure current of nRF24l01
+  - #### Without Capacitor
+    - #### Standby mode :- 0.04 mA
+    - #### Sleep mode :- 0.00 mA
+  - #### With capacitor (1uF)
+    - #### Standby mode :- 1.72 mA
+    - #### Sleep mode :- 1.67 mA
+  - #### With capacitor (0.1uF)
+    - #### Standby mode :- 1.67 mA 
+    - #### sleep mode :- 1.62 mA
