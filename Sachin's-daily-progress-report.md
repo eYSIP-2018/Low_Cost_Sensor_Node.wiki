@@ -82,19 +82,28 @@
   - *LOW* power 8 meter 
   - *MAX* power 16 meter
 * #### how to install  BOOTLOADER tutorials. ([refer](https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader))
-* #### Diffrent available NRF24L01+ modules such as NRF24L01+PA+LNA.
-* #### Diffrence between NRF24L01 , NRF24L01+,NRF24L01+PA+LNA with refrence to performance parameter such as
+* #### Different available NRF24L01+ modules such as NRF24L01+PA+LNA.
+* #### Difference between NRF24L01 , NRF24L01+,NRF24L01+PA+LNA with reference to performance parameter such as
     - cost, power levels, range ,LNA availability, Receive Power Detector (RPD) parameter.
-* #### Study and verification testing of diffrent modes with refrence to current consumption in NRF24l01+.
+* #### Study and verification testing of different modes with reference to current consumption in NRF24l01+.
   - transmitter on *LOW* power (observed results)
-  - active TX -> 1.2 mA
-  - standby I -> 0.04 mA (26 uA in Datasheet)
-  - power down -> 0.00 mA (DMM is not having capability to read upto nA) Theoratical values ( 900nA)
+   1. Without capacitor in between VCC and GND 
+    - active TX -> 1.2 mA
+    - standby I -> 0.04 mA (26 uA in Datasheet)
+    - power down -> 0.00 mA (DMM is not having capability to read upto nA) Theoratical values ( 900nA)
+   2.  With 1uF capacitor 
+    - active TX -> 2.1mA
+    - standby I -> 1.72mA (26uA in Datasheet)
+    - power down -> 1.68mA
+   3.  With 0.1uF capacitor 
+    - active TX -> 2.1mA
+    - standby I -> 1.68mA (26uA in Datasheet)
+    - power down -> 1.63mA 
 ---
 ## Day 8 (30th May 2018)
 * #### Importing Rf24 C++ library library into ATMEL studio 7.0
 * #### Problems faced while importing arduino sketch  directly to atmel studio 7.  
 * #### Installed  Bootloader on Pro mini using Arduino nano as ISP .
-* #### studied basics of avrdude commads.
+* #### studied basics of avrdude commands.
 * #### Burning of hex file in pro mini using avrdude.
 ---
