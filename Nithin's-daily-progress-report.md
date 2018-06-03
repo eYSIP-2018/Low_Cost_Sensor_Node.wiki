@@ -25,7 +25,7 @@ a node also functions as a router and can relay messages for its neighbors. Thro
   - Research paper of **Low cost sensor node for wireless sensor network** ([link](https://www.researchgate.net/profile/Edison_Pignaton_de_Freitas/publication/234127700_Namimote_A_Low-Cost_Sensor_Node_for_Wireless_Sensor_Networks/links/02e7e525f3da2e0cb0000000/Namimote-A-Low-Cost-Sensor-Node-for-Wireless-Sensor-Networks.pdf?origin=publication_detail))
   - Research paper of **Design and Implementation of a Low Cost Wireless Sensor Network using 
 Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&rct=j&url=http://www.ijsret.org/pdf/121571.pdf&ved=2ahUKEwja6pvglrfbAhUKpY8KHXawBdgQFjAEegQIAhAB&usg=AOvVaw2ieCeAYZEbi_OjxTF_7dHA))
-- Made an effort to understand the essential libraries 
+- Made an immense effort to understand the essential libraries 
   - **RF24** ([link](https://tmrh20.github.io/RF24/))
   - **RF24Mesh** ([link](http://tmrh20.github.io/RF24Mesh/))
 
