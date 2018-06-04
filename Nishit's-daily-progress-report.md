@@ -76,3 +76,13 @@
     - #### Standby mode :- 1.67 mA 
     - #### sleep mode :- 1.62 mA
 * #### component listing
+
+---
+## Day 9 (31th May)
+* #### watching eagle tutorials
+* #### Study of multitransmitter and one reciver
+
+---
+## Day 10 (1st June)
+* #### start making design of eagle schamatic
+* #### Impliment on one reciver and two transmitter, And data is recive from both transmitter
