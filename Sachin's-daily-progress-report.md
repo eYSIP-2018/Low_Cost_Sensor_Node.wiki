@@ -121,8 +121,15 @@
 * #### SPI library of arduino study.
 * #### Along with finding which arduino functions that is used by  RF24 library.
 ---
-## Day 12 (30th May 2018)
-* #### 
+## Day 12 (5th june 2018)
+* #### Written own embedded C code for pinmode and digital write function.
+* #### Resolved issue of data differentiating of 2 transmitter using pipe address.
+* #### Studied about timers in Atmega328p.
+* #### Written code for UART in Embedded C.
+## Day 13 (6th june 2018 )
+* #### nRF24L01 code merging with Atmega328p low power mode .
+* #### And testing of nrf+Atmega merged code in power down mode.
+* #### Measurement of sleep mode (power down)current of nRF24L01 and Atmega328p on DSO using shunt Resistance.
 ---
 
 
