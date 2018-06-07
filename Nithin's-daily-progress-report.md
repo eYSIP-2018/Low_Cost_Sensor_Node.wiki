@@ -30,3 +30,21 @@ Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&r
   - **RF24Mesh** ([link](http://tmrh20.github.io/RF24Mesh/))
 
 ---
+## Day 4 (5th June 2018)
+   - Continued to understand RF24 library
+     - Extracted necessary data from the RF24 library 
+   - Watched few video tutorials on Youtube based on mesh networking
+     - How to use RF24Mesh library in mesh networking of nRF24L01**
+   - Referred some example codes for the same.
+---
+## Day 5 (6th June 2018)
+   - Tried to develop a simple transmitter code and receiver code on my own, but unfortunately the code didn't worked..!
+     - But finally I debugged it and made it work.
+   - Made a network of 3 nodes communicating peer-to-peer with each other in mesh network.
+     - The code was not working properly
+     - The transmitted data was not able to reach the destination end receiver point it was lost in between while transmitted from 2nd node to 3rd node.
+---
+## Day 6 (7th June 2018)
+   - After facing numerous errors in the above code finally was able to make that code work.
+   - Resolved all problems and developed a mesh network using 3 nRF24L01 modules.
+ 
