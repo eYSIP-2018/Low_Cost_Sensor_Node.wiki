@@ -84,5 +84,23 @@
 
 ---
 ## Day 10 (1st June)
-* #### start making design of eagle schamatic
-* #### Impliment on one reciver and two transmitter, And data is recive from both transmitter
+* #### start making design of eagle schematic
+* #### Implement on one receiver and two transmitter, And data is receive from both transmitter
+
+---
+## Day 11 (2nd June)
+* #### Working on Eagle schematic
+* #### Watch tutorial for costume library
+* #### create library as per requirement
+
+---
+## Day 12 (5th June)
+* #### Made presentation
+* #### Take reading in outdoor environment at 250 kbps data rate and covered with acrylic box 
+* #### change schematic as per sir suggestion 
+
+---
+## Day 13 (6th June)
+* #### Edit presentation as per sir suggestion
+* #### Completed schematic p and nRF
+* #### Take current reading of Atmega328p and nRF24L01 in DSO
