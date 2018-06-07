@@ -107,3 +107,22 @@
 * #### studied basics of avrdude commands.
 * #### Burning of hex file in pro mini using avrdude.
 ---
+## Day 9 (31th May 2018)
+* #### Studied basic concept in  Embedded C++.
+* #### Started for how to communicate between 2 transmitter and one receiver.
+---
+## Day 10 (1st june 2018)
+* #### Established communication between 2 transmitter and 1 Reciever
+* #### Studied Concept of pipe in nRF24L01 datasheet and related APIs.
+* #### But still problem in differentiating data of 2 transmitter at receiver.
+---
+## Day 11 (2nd May 2018)
+* #### Study about Atmega328p ports and related registers.
+* #### SPI library of arduino study.
+* #### Along with finding which arduino functions that is used by  RF24 library.
+---
+## Day 12 (30th May 2018)
+* #### 
+---
+
+
