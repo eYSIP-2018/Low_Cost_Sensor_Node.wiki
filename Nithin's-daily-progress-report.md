@@ -34,7 +34,7 @@ Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&r
    - Continued to understand RF24 library
      - Extracted necessary data from the RF24 library 
    - Watched few video tutorials on Youtube based on mesh networking
-     - How to use RF24Mesh library in mesh networking of nRF24L01**
+     - How to use RF24Mesh library in mesh networking of nRF24L01
    - Referred some example codes for the same.
 ---
 ## Day 5 (6th June 2018)
