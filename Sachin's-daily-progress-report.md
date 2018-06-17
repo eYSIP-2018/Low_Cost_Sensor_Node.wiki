@@ -158,11 +158,15 @@
 * ####  235 errors shown by ATMEL .
 * ####  Imported gpio.h (written in Embedded by me) file in same project for replacement of arduino functions.
 * ####  Replaced all arduino  functions in RF24,h and RF24.cpp file with function names in gpio.h 
+* #### Error for multiple definitions for functions in gpio.h
+* #### Created gpio.h (only declarations of functions) and gpio.c (with Function definitions) seperately.
 ---
 ## Day 19 (13th june 2018 )
 * ####  Still there are errors in whole atmel project .
-* #### studied about diffremt types of qualifiers in C/C++ like  *Volatile* ,*Static* .
-
+* ####  Studied about diffremt types of qualifiers in C/C++ like  *Volatile* ,*Static* .
+* ####  Error for *Undefined refrence to function in gpio.c*
+* #### Learned about how to import C file in C++ Project.
+* #### After Successfully modifying RF24.cpp file whole whole project copilled with zero errors.
 ---
 
 
