@@ -101,7 +101,7 @@
     - power down -> 1.63mA 
 ---
 ## Day 8 (30th May 2018)
-* #### Importing Rf24 C++ library library into ATMEL studio 7.0
+* #### STtarted Importing Rf24 C++ library library into ATMEL studio 7.0
 * #### Problems faced while importing arduino sketch  directly to atmel studio 7.  
 * #### Installed  Bootloader on Pro mini using Arduino nano as ISP .
 * #### studied basics of avrdude commands.
@@ -131,5 +131,40 @@
 * #### And testing of nrf+Atmega merged code in power down mode.
 * #### Measurement of sleep mode (power down)current of nRF24L01 and Atmega328p on DSO using shunt Resistance.
 ---
+## Day 14 (7th june 2018 )
+* ####  Successfully Reading of fuse bits in atmega328p using stk500 programmer.
+* ####  Studied more about fuse bits in Atmega and how to modify using AVRDude .
+* #### Successfully uploaded Bootloader on ATmega16 using stk500 programmer.
+
+---
+## Day 15 (8th june 2018 )
+* ####  Successfully Reading and modifying of fuse bits in atmega328p using stk500 programmer.
+* ####  Started for understanding some useful concept in C++.
+* ####  Started creating a library for own embeeded functions which are used by RF24 library.
+---
+## Day 16 (9th june 2018 )
+* ####  Started modifying RF24_config,h file.
+* #### Learned diffrent function used in that library like ,printf_p Positional parameters .
+* #### Modified RF24_config,h file as required by Atmega328p.
+---
+## Day 17 (11th june 2018 )
+* ####  Started learning the  C++ concept used by RF24.h and RF24.cpp
+* ####  listed useful APIs used by RF24 class object in RF24.cpp file.
+* ####  Started Removing unwanted part in RF24.cpp file for ATmega328p.
+* ####  Along with this I listed the private and public member functions and variables.
+---
+## Day 18 (12th june 2018 )
+* ####  Imported RF24.h,Rf24.cpp,RF24_config.h, SPI.h,SPI.cpp in Atmel
+* ####  235 errors shown by ATMEL .
+* ####  Imported gpio.h (written in Embedded by me) file in same project for replacement of arduino functions.
+* ####  Replaced all arduino  functions in RF24,h and RF24.cpp file with function names in gpio.h 
+---
+## Day 19 (13th june 2018 )
+* ####  Still there are errors in whole atmel project .
+* #### studied about diffremt types of qualifiers in C/C++ like  *Volatile* ,*Static* .
+
+---
+
+
 
 
