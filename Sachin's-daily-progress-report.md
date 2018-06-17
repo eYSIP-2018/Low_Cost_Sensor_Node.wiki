@@ -158,6 +158,8 @@
 * ####  235 errors shown by ATMEL .
 * ####  Imported gpio.h (written in Embedded by me) file in same project for replacement of arduino functions.
 * ####  Replaced all arduino  functions in RF24,h and RF24.cpp file with function names in gpio.h 
+* #### Included required header files in gpio.h file as required by SPI and RF24 files.
+* #### Such As <stdint-gcc.h> <stdbool.h> <avr/pgmspace.h> etc.
 * #### Error for multiple definitions for functions in gpio.h
 * #### Created gpio.h (only declarations of functions) and gpio.c (with Function definitions) seperately.
 ---
@@ -167,6 +169,25 @@
 * ####  Error for *Undefined refrence to function in gpio.c*
 * #### Learned about how to import C file in C++ Project.
 * #### After Successfully modifying RF24.cpp file whole whole project copilled with zero errors.
+---
+## Day 20 (14th june 2018 )
+* ####  Tested code on transmitter side working fine but still error with Receiver side.
+* ####  Debugging using what  the functions are doing while nrf24L01 in RX mode.
+* ####  Studied about SPI in *ATmega328p* and *nRF24L01+* .
+* ####  Written SPI.H and SPI.cpp for Atmega328p referring datasheet of ATmega328p.
+* ####  But still some problem with transmitter and Receiver is not working.
+---
+## Day 21  (15th june 2018 )
+* ####   I am absent because of Cough and cold.
+---
+
+## Day 22  (16th june 2018 )
+* #### Finding whats wrong happening with Receivers.
+* #### Receiver function which register modifies in NRF24L01+ and what it does accordingly debugging is done. 
+* #### Debugging by testing is SPI library working properly by reading registers in NRF24L01+.
+* #### Problem solved ,error in RF24.cpp file .
+* #### Error in reading data in program space ,i.e.pgm_read_byte macro not working as required because of conflict in data types.
+* #### Firmware for RF24 is ready to use in ATMEL both TX and RX working properly.
 ---
 
 
