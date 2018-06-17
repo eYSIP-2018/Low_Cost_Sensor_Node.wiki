@@ -66,11 +66,36 @@ Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&r
    - The if else logic was inconvenient and not at all user-friendly so shifted to another idea of data parsing method at 
      the receiver end. 
    - For data parsing the data must be stored in a string which i was not knowing.
-   - Then i learnt how to make a string alone with storing a data in a string.
-   - Build a code of transmitter using string to store data but it didn't worked.
+   - Then i learnt how to make a string along with storing a data in a string.
 ---
 ## Day 10 (12th June 2018)
+   - Build a code of transmitter using string to store data but it didn't worked.
    - Solved the errors of transmitter code and tried to transmit data in a string.
    - Prepared a transmitter and receiver code using string.
+---
 ## Day 11 (13th June 2018)
-   - 
+   - By taking the reference of the example codes given in the arduino library gathered knowledge about how to append a 
+     string. 
+   - Also learnt about concatenating two strings.
+   - Build and implemented a mesh network of using 4 **nRF24L01**. 
+## Day 12 (14th June 2018)
+   - Referred RF24Network Library for building a user friendly network and reliable too.
+   - Studied few articles online about how to send packets in most efficient method.
+--- 
+## Day 13 (15th June 2018)
+   - Build a program to take analog voltage reading for battery level indication.
+   - And tried to send that data through a mesh network from one end node to another end node.
+   - But there was a error while taking those float values into a string.
+   - So firstly it was converted into character then into a string using dtostrf() function 
+     for ex:: dtostrf(data, 4, 4, sen1) where data is the address where float value is stored and first "4" is length of 
+     value, next "4" is for the precision and last sen1 is nothing but the string containing the float value.
+---
+## Day 14 (16 June 2018)
+   - Interfaced dht22 digital temperature sensor but the library was having some error in it.
+   - Some of the files was missing in its library so debugged that error by downloading the required files.
+   - Took the reading of temperature and humidity using DHT.h library
+   - Developed a packet form for data transmission.
+   - It would in like Starting with a particular node id and ending with a special character in between our sensor data 
+     seperated by "|"
+---
+## Day 15 (18 June 2018) 
