@@ -47,4 +47,30 @@ Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&r
 ## Day 6 (7th June 2018)
    - After facing numerous errors in the above code finally was able to make that code work.
    - Resolved all problems and developed a mesh network using 3 nRF24L01 modules.
- 
+ ---
+## Day 7 (8th June 2018)
+   - Researched about how to differentiate different data from multiple nodes.
+   - Build a basic code to differentiate different data at receiver end using a basic logic of if else.
+   - That logic was able to differentiate only two different data which is received. So it was getting complicated for 
+     more number of data's.
+---
+## Day 8 (9th June 2018)
+   - Build a logic which was able to differentiate 4 different nodes but there was a problem of time synchronization 
+     because sometimes some of the packets was not received at the receiver end or was received late with an unnecessary 
+     delay.
+   - It was a difficult challenge to synchronize time in that logic..
+   - Studied some research papers for solving time synchronization problem ([link] 
+     (http://journals.sagepub.com/doi/pdf/10.1155/2013/192128))   
+---
+## Day 9 (11th June 2018)
+   - The if else logic was inconvenient and not at all user-friendly so shifted to another idea of data parsing method at 
+     the receiver end. 
+   - For data parsing the data must be stored in a string which i was not knowing.
+   - Then i learnt how to make a string alone with storing a data in a string.
+   - Build a code of transmitter using string to store data but it didn't worked.
+---
+## Day 10 (12th June 2018)
+   - Solved the errors of transmitter code and tried to transmit data in a string.
+   - Prepared a transmitter and receiver code using string.
+## Day 11 (13th June 2018)
+   - 
