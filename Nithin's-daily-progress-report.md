@@ -5,13 +5,12 @@ Discussed about the till date work done with my colleagues
 ---
 ## Day 2 (1st June 2018)
 
-1) What is wireless mesh networks ?
-- The wireless mesh network topology developed at MIT for industrial control and sensing is a point-to-point-to-point, or 
-peer-to-peer, system called an ad hoc, multi hop network. A node can send and receive messages, and in a mesh network, 
+###1) What is wireless mesh networks ?
+###- The wireless mesh network topology developed at MIT for industrial control and sensing is a point-to-point-to-point, or peer-to-peer, system called an ad hoc, multi hop network. A node can send and receive messages, and in a mesh network, 
 a node also functions as a router and can relay messages for its neighbors. Through the relaying process, a packet of wireless data will find its way to its destination, passing through intermediate nodes with reliable communication links.
-  - Refer ([Link](https://www.sensorsmag.com/components/wireless-mesh-networks))
+###  - Refer ([Link](https://www.sensorsmag.com/components/wireless-mesh-networks))
 
-2) Gathered information about the Core Components:-
+###2) Gathered information about the Core Components:-
  
  **nRF24L01** 
 - Overview of **nRF24L01** Refer ([link](https://www.sparkfun.com/datasheets/Components/nRF24L01_prelim_prod_spec_1_2.pdf))
@@ -20,9 +19,9 @@ a node also functions as a router and can relay messages for its neighbors. Thro
 - Overview of **Atmega328p** Refer ([link](https://www.google.co.in/url?sa=t&source=web&rct=j&url=http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf&ved=2ahUKEwiG3eTGk7fbAhUGLo8KHT-eBGYQFjABegQIAxAB&usg=AOvVaw19jM_ZlrC2jxLbo5nG5S4Y )) 
 ---
 ## Day 3 (2nd June 2018)
-- Gone through few research papers related to Wireless sensor network
-  - Research paper of **Overview of Wireless mesh networks** ([link](https://www.researchgate.net/profile/M_F_M_Salleh/publication/275594880_Overview_of_Wireless_Mesh_Networks/links/558a2aaa08ae9076016fbb80/Overview-of-Wireless-Mesh-Networks.pdf?origin=publication_detail))
-  - Research paper of **Low cost sensor node for wireless sensor network** ([link](https://www.researchgate.net/profile/Edison_Pignaton_de_Freitas/publication/234127700_Namimote_A_Low-Cost_Sensor_Node_for_Wireless_Sensor_Networks/links/02e7e525f3da2e0cb0000000/Namimote-A-Low-Cost-Sensor-Node-for-Wireless-Sensor-Networks.pdf?origin=publication_detail))
+-### Gone through few research papers related to Wireless sensor network
+  -###Research paper of **Overview of Wireless mesh networks** ([link](https://www.researchgate.net/profile/M_F_M_Salleh/publication/275594880_Overview_of_Wireless_Mesh_Networks/links/558a2aaa08ae9076016fbb80/Overview-of-Wireless-Mesh-Networks.pdf?origin=publication_detail))
+  -### Research paper of **Low cost sensor node for wireless sensor network** ([link](https://www.researchgate.net/profile/Edison_Pignaton_de_Freitas/publication/234127700_Namimote_A_Low-Cost_Sensor_Node_for_Wireless_Sensor_Networks/links/02e7e525f3da2e0cb0000000/Namimote-A-Low-Cost-Sensor-Node-for-Wireless-Sensor-Networks.pdf?origin=publication_detail))
   - Research paper of **Design and Implementation of a Low Cost Wireless Sensor Network using 
 Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&rct=j&url=http://www.ijsret.org/pdf/121571.pdf&ved=2ahUKEwja6pvglrfbAhUKpY8KHXawBdgQFjAEegQIAhAB&usg=AOvVaw2ieCeAYZEbi_OjxTF_7dHA))
 - Made an immense effort to understand the essential libraries 
