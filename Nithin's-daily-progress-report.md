@@ -58,8 +58,7 @@ Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&r
      because sometimes some of the packets was not received at the receiver end or was received late with an unnecessary 
      delay.
    - It was a difficult challenge to synchronize time in that logic..
-   - Studied some research papers for solving time synchronization problem ([link] 
-     (http://journals.sagepub.com/doi/pdf/10.1155/2013/192128))   
+   - Studied some research papers for solving time synchronization problem ([link](http://journals.sagepub.com/doi/pdf/10.1155/2013/192128))   
 ---
 ## Day 9 (11th June 2018)
    - The if else logic was inconvenient and not at all user-friendly so shifted to another idea of data parsing method at 
@@ -98,3 +97,17 @@ Arduino and nRF24L01(+)** ([link](https://www.google.co.in/url?sa=t&source=web&r
      seperated by "|"
 ---
 ## Day 15 (18 June 2018) 
+   - Build a code for 3 node mesh network which consist of one transmitter, one transceiver and one end receiver 
+     each nodes i.e., transmitter and transceiver will send individual packets of its own and the end receiver 
+     will receive both the packets and identify which data belongs to which transmitter.
+   - Started working on esp32 dev module for using it as a gateway for uploading data on the thingspeak cloud
+   - Referred the ([datasheet](https://www.google.com/url?sa=t&source=web&rct=j&url=https://espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf&ved=2ahUKEwit383H6ODbAhVMfSsKHbXhAawQFjAAegQIAhAB&usg=AOvVaw36NvMsK4MvrPdxjJU_rLR3)) of the module.
+---
+## Day 16 (19 June 2018)
+   - Researched about how to log data into the cloud using espressif esp32 libraries 
+   - Installed necessary libraries and boards in Arduino IDE
+   - Referred some video tutorials by ANDREAS SPIESS on YouTube based on getting started with esp32 ([video](https://youtu.be/jhjZZkKupk8))
+   - Referred few examples given in the arduino IDE and few blogs of Andreas Spiess on github.
+   - Build a code for uploading real time data into the thingspeak cloud but unfortunately the code didn't worked. As I was not knowing about how to initialize thingspeak library in the cloud ([video](https://youtu.be/AK4Lp1Ko0l8))
+   - After solving all the errors present in the code I successfully uploaded real time data into the thingspeak 
+     cloud.
