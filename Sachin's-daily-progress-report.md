@@ -213,4 +213,10 @@
 * #### created packet format for data transmission using only one byte for one sensor data.
 * #### writing embedded code for above all this and implementation  successfully.
 ---
-
+## Day 27  (22nd june 2018 )
+* ## Progress presentation 2
+---
+## Day 28  (23rd june 2018 )
+* #### writing embedded code for ADC read and conversion selecting proper clock source .
+* ####  Watched video of prabhakar sir  ( *Design for IOT* )for LDO current consumption.
+---
