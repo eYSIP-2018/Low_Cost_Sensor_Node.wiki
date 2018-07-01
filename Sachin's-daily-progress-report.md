@@ -189,7 +189,17 @@
 * #### Error in reading data in program space ,i.e.pgm_read_byte macro not working as required because of conflict in data types.
 * #### Firmware for RF24 is ready to use in ATMEL both TX and RX working properly.
 ---
+## Day 23  (18th june 2018 )
+* ####  Read papers about how duty cycling is done in LOW-power WSN
+* #### Studied about available WSN power consumption analysis.
+---
 
-
+## Day 24  (19th june 2018 )
+* ####  Read papers about diffrent methods for synchronization in STAR network. ([refer](https://ieeexplore.ieee.org/abstract/document/5753777/))
+* #### Referred papers about wireless synchronization 
+1. RBS
+2. TPSN
+3. FTSP
+---
 
 
