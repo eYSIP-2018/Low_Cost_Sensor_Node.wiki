@@ -204,6 +204,13 @@
 ## Day 25  (20th june 2018 )
 * #### Studied more deeply about frame /packet format in NRF24L01+ from datasheet ([NRF24L01+](https://www.sparkfun.com/datasheets/Components/SMD/nRF24L01Pluss_Preliminary_Product_Specification_v1_0.pdf))
 * #### How data synchronization is obtained in Star network using inbuilt hardware in NRF24L01+
-* #### Data synchronization by setting different ARD (Auto Retransmission delay )in NRF24L01+.
+* #### Data synchronization by setting different ARD (Auto Re-transmission delay )in NRF24L01+.
+* #### Tried implementation FTSP for network of two nodes with Receiver HUB also in sleep .
+* #### It worked for one to one but algorithm is not working for 2 transmitters with local clock.
+---
+## Day 26  (21th june 2018 )
+* #### Implemented network of 3 TX and one RX using ARD concept .
+* #### created packet format for data transmission using only one byte for one sensor data.
+* #### writing embedded code for above all this and implementation  successfully.
 ---
 
