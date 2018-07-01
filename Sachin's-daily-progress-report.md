@@ -220,3 +220,14 @@
 * #### writing embedded code for ADC read and conversion selecting proper clock source .
 * ####  Watched video of prabhakar sir  ( *Design for IOT* )for LDO current consumption.
 ---
+
+## Day 29-32 (25th june 2018 - 28th june 2018)
+* #### Establishing handshaking between ESP32 and receiver.
+* #### synchronization problem for serial communication because of local different clock sources .
+* #### Putting ESP32 in sleep mode and waking up using external interrupt 0.
+* #### There is issue in serial communication because  due to baud rate is very slow it takes time to data transfer.
+* #### Uploaded  successfully dummy data of four nodes on Thingspeak cloud using esp32 and atmega328p.
+* #### writing and testing of Serial communication methods in embedded for atmega328p in ATMEL studio.
+
+
+---
