@@ -228,6 +228,9 @@
 * #### There is issue in serial communication because  due to baud rate is very slow it takes time to data transfer.
 * #### Uploaded  successfully dummy data of four nodes on Thingspeak cloud using esp32 and atmega328p.
 * #### writing and testing of Serial communication methods in embedded for atmega328p in ATMEL studio.
-
-
+---
+## Day 33  (29th june 2018 )
+* #### Implementing star network of four nodes and testing.
+* #### Merging gateway receiver code with nrf receiver .
+* #### Successfully uploaded data of four nodes with duty-cycling at TX side on Thingspeak cloud using ESP32.
 ---
