@@ -201,5 +201,9 @@
 2. TPSN
 3. FTSP
 ---
-
+## Day 25  (20th june 2018 )
+* #### Studied more deeply about frame /packet format in NRF24L01+ from datasheet ([NRF24L01+](https://www.sparkfun.com/datasheets/Components/SMD/nRF24L01Pluss_Preliminary_Product_Specification_v1_0.pdf))
+* #### How data synchronization is obtained in Star network using inbuilt hardware in NRF24L01+
+* #### Data synchronization by setting different ARD (Auto Retransmission delay )in NRF24L01+.
+---
 
